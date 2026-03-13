@@ -1,0 +1,176 @@
+style.css * {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+    transition: .5s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+
+body {
+    width: 800px;
+    margin: 0 auto;
+    padding: 0 0 50px 0;
+}
+
+.h2 {
+    font-weight: bold;
+    margin: 20px 0 20px 0;
+}
+
+/* header section */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 5px;
+}
+
+.logo img {
+    width: 60px;
+}
+
+/* hero section */
+.hero {
+    padding: 40px;
+    margin: 35px 0;
+    border-radius: 10px;
+    background-color: rgba(239, 116, 116, 0.2);
+    display: flex;
+    align-items: center;
+    box-shadow: 0 4px 4px #00000025;
+}
+
+.col1 {
+    width: 60%;
+}
+
+.col1 h1 {
+    font-weight: bolder;
+    margin: 15px 0;
+}
+
+.col1 p {
+    margin: 15px 90px 15px 0;
+}
+
+.col1 h2 {
+    color: #f0166d;
+    font-weight: 600;
+}
+
+.col1 button {
+    padding: 10px 30px;
+    margin: 10px 0;
+    background-color: #f0166d;
+    border: 0;
+    border-radius: 5px;
+    cursor: pointer;
+    box-shadow: 0 4px 4px #00000025;
+}
+
+
+.col2 img {
+    width: 250px;
+}
+
+
+/* categories section */
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.col {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 250px;
+    border-radius: 10px;
+    padding: 10px 0;
+}
+
+.col h3 {
+    color: #fff;
+    font-size: 20px;
+}
+
+.col img {
+    width: 40px;
+}
+
+/*  */
+
+.komola {
+    background-color: #ff9c35;
+}
+
+.golapi {
+    background-color: #ff136f;
+}
+
+.neel {
+    background-color: #3f06f9;
+}
+
+/* shoe section */
+.shoecol {
+    background-color: #f5f5f5;
+    margin: 0 10px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 4px 4px #00000025;
+    border-radius: 15px;
+}
+
+.shoecol h3,
+p,
+h4,
+button {
+    margin: 10px 0;
+}
+
+.shoecol h3,
+h4 {
+    font-weight: bold;
+}
+
+.shoecol button {
+    background-color: black;
+    padding: 10px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    color: white;
+    box-shadow: 0 4px 4px #00000025;
+}
+.shoecol img {
+    width: 200px;
+}
+
+/* footer section */
+footer {
+    margin: 100px 0 0 0;
+    padding: 100px;
+    background-color: rgba(239, 116, 116, 0.2);
+    border-radius: 5px;
+    text-align: center;
+}
+
+footer h2 {
+    font-weight: bold;
+}
+
+form input {
+    border: 0;
+    padding: 15px;
+    width: 300px;
+    border-radius: 7px 0 0 7px;
+}
+
+form button {
+    margin: 0 0 0 -5px;
+    border: 0;
+    background-color: #ff136f;
+    padding: 15px;
+    border-radius: 0 7px 7px 0;
+}
